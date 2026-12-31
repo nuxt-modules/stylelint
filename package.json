@@ -35,7 +35,7 @@
     "chokidar": "^4.0.3",
     "pathe": "^2.0.3",
     "stylelint-webpack-plugin": "^5.0.1",
-    "vite-plugin-stylelint": "^6.0.0"
+    "vite-plugin-stylelint": "^7.1.0"
   },
   "devDependencies": {
     "@nuxt/eslint-config": "latest",
